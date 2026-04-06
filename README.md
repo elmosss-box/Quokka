@@ -1,4 +1,3 @@
-```
 # Write-up: Quokka - TheHackersLabs
 
 ![Logo de Quokka](tu_imagen_de_portada.png)
@@ -18,9 +17,8 @@
 ### Descubrimiento de Host
 Se realizó un escaneo ARP en la red local para identificar la IP del objetivo dentro del segmento `192.168.1.0/24`.
 
-```bash
+```
 sudo nmap -sn 192.168.1.0/24
-
 ```
 
 > **Nota:** Se identificó la IP `192.168.1.171` gracias al OUI de la MAC asociado a Oracle VirtualBox.
